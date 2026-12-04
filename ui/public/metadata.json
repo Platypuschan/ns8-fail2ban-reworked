@@ -1,8 +1,8 @@
 {
   "name": "Fail2ban",
   "description": {
-    "en": "Permanent bans and a shared whitelist for NethServer 8.",
-    "de": "Dauerhafte IP-Sperren und eine gemeinsame Whitelist f\u00fcr NethServer 8."
+    "en": "Fail2ban for NS8 with one shared, permanent ban list and whitelist across all your nodes, synchronized through a coordinator. A ban blocks all IP traffic. Detects failed logins for SSH, cluster admin, Gitea, Organizr and Samba, reports new bans through ntfy and keeps working on disconnected nodes.",
+    "de": "Fail2ban für NS8 mit einer gemeinsamen, dauerhaften Sperrliste und Whitelist für alle deine Nodes, abgeglichen über einen Koordinator. Eine Sperre blockiert den gesamten IP-Verkehr. Erkennt fehlgeschlagene Anmeldungen bei SSH, Cluster-Admin, Gitea, Organizr und Samba, meldet neue Sperren per ntfy und arbeitet auch bei getrennten Nodes weiter."
   },
   "categories": [
     "security"
